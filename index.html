@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dedektif Gizlilik Politikası</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d141c);--ink:light-dark(#1d2228,#e9eef3);--mute:light-dark(#5c6670,#93a3b3);--line:light-dark(#e2ddd2,#253444);--box:light-dark(#f6f3ec,#15202b);--link:light-dark(#b0222f,#ff7a84)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.tape{height:12px;background:repeating-linear-gradient(-45deg,#ffcc00 0 16px,#111 16px 28px)}
+main{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+h1{font-size:clamp(30px,6vw,40px);line-height:1.1;margin:8px 0 6px;letter-spacing:-.01em}
+h2{font-size:19px;margin:30px 0 6px}
+p{margin:0 0 12px}
+.date{color:var(--mute);font-size:15px}
+.intro{font-size:18px}
+.summary{background:var(--box);border:1px solid var(--line);border-radius:12px;padding:4px 18px 10px;margin-top:20px}
+.summary h2{margin-top:14px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin-bottom:6px}
+a{color:var(--link);overflow-wrap:anywhere}
+.switch{text-align:right;font-size:15px;margin:0}
+article+article{border-top:1px solid var(--line);margin-top:56px;padding-top:28px}
+footer{color:var(--mute);font-size:14px;text-align:center;padding:0 20px 40px}
+</style>
+</head>
+<body>
+<div class="tape" aria-hidden="true"></div>
+<main>
+<article id="tr" lang="tr">
+<p class="switch"><a href="#en">English version ↓</a></p>
+<h1>Dedektif Gizlilik Politikası</h1>
+<p class="date">Yürürlük tarihi: 2 Aralık 2026</p>
+<p class="intro">Bu politika, Yunus Emre Altınel (“geliştirici”, “biz”) tarafından geliştirilen Dedektif iOS uygulamasının (“Uygulama”) hangi verileri nasıl işlediğini açıklar. Sorularını <a href="mailto:altinelyunusemre@gmail.com">altinelyunusemre@gmail.com</a> adresine yazabilirsin.</p>
+<section class="summary"><h2>Kısaca</h2>
+<ul><li>Hesap açmanı istemiyoruz. Adın, e-posta adresin, telefon numaran gibi bilgileri toplamıyoruz.</li><li>Kendi sunucumuz yok. Oyun ilerlemen ve notların bize gönderilmez.</li><li>Uygulamada Google AdMob reklamları gösterilir. Google, reklam göstermek için bazı cihaz verilerini toplar (6. bölüm).</li></ul>
+</section>
+<section><h2>1. Cihazında saklanan veriler</h2>
+<p>Oyun ilerlemen (açtığın ipuçları, hamleler, suçlamalar), şüphelilere koyduğun işaretler ve notlar, bitirdiğin vakaların arşivi ve ayarların (müzik, bildirim) yalnızca cihazında saklanır.</p>
+<p>Bu verilere biz erişemeyiz. Uygulamayı silince cihazdaki kopyaları da silinir.</p>
+</section>
+<section><h2>2. iCloud yedeği</h2>
+<p>iCloud açıksa ilerlemen ve arşivin, Apple&#x27;ın iCloud anahtar-değer deposu aracılığıyla kendi iCloud hesabına eşitlenir. Böylece uygulamayı yeniden yüklediğinde ya da yeni cihaza geçtiğinde kaldığın yerden devam edersin.</p>
+<p>Bu veriler Apple tarafından, senin hesabında saklanır; geliştirici erişemez. Apple&#x27;ın politikası: <a href="https://www.apple.com/legal/privacy/">www.apple.com/legal/privacy/</a></p>
+</section>
+<section><h2>3. Game Center ve ekip vakaları</h2>
+<p>Ekip vakası oynarsan Apple Game Center hesabındaki görünen adın ve oyuncu kimliğin kullanılır.</p>
+<p>Maç verisi (seçilen vaka, açılan ipuçları ve kimin açtığı, ekip panosuna yazdığın notlar, suçlama oyları) Apple&#x27;ın sunucularında saklanır ve ekip arkadaşlarınla paylaşılır. Panoya kişisel bilgi yazmamanı öneririz.</p>
+</section>
+<section><h2>4. Bildirimler</h2>
+<p>“Yeni hamlen hazır” bildirimleri cihazında yerel olarak kurulur; bunun için hiçbir yere veri gönderilmez. Ekip vakalarında sıranın geldiğini Game Center bildirir.</p>
+</section>
+<section><h2>5. Ses</h2>
+<p>Arka plan müziği cihazdaki bir ses dosyasından çalınır. Mikrofon kullanılmaz.</p>
+</section>
+<section><h2>6. Reklamlar (Google AdMob)</h2>
+<p>Uygulama, Google LLC&#x27;nin Google Mobile Ads SDK&#x27;sını kullanır. Geçiş reklamları belirli aralıklarla, ödüllü reklamlar ise yalnızca sen istersen (“Reklam izle, +1 hamle”) gösterilir.</p>
+<p>Google bu SDK aracılığıyla şunları toplayabilir: IP adresi ve buna dayalı yaklaşık konum; cihazın reklam kimliği (IDFA, yalnızca iOS izleme iznini verirsen) ya da uygulamaya özgü kimlikler; cihaz ve uygulama bilgileri; performans ve çökme verileri; gördüğün reklamlar ve reklamlarla etkileşimlerin.</p>
+<p>Bu veriler reklam göstermek ve ölçmek, iznin varsa reklamları kişiselleştirmek, sahte tıklamaları önlemek ve analiz için kullanılır. Google bu veriler için kendi adına veri sorumlusudur.</p>
+<p>Google Gizlilik Politikası: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> — Google&#x27;ın, hizmetlerini kullanan uygulamalardaki bilgileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+</section>
+<section><h2>7. Seçimlerin</h2>
+<p>iOS izleme izni: Uygulama izleme izni isterse “İzin Verme” diyebilirsin; bu durumda reklam kimliğin paylaşılmaz ve kişiselleştirilmemiş reklamlar görürsün. Bu ayarı istediğin zaman iPhone Ayarları &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden değiştirebilirsin.</p>
+<p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre&#x27;de Google&#x27;ın izin formu gösterilir. Seçimini Uygulama &gt; Ayarlar &gt; Gizlilik bölümünden değiştirebilirsin.</p>
+<p>Uygulama &gt; Ayarlar &gt; Gizlilik &gt; “Tüm verilerimi sil” ile cihazındaki ve iCloud&#x27;daki bütün oyun verilerini silebilirsin. Tek bir vakayı da vaka menüsündeki “Vakayı sıfırla” ile silebilirsin.</p>
+</section>
+<section><h2>8. Çocuklar</h2>
+<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız.</p>
+</section>
+<section><h2>9. Yurt dışına aktarım</h2>
+<p>iCloud, Game Center ve AdMob kullanıldığında veriler Apple&#x27;ın ve Google&#x27;ın Türkiye dışındaki sunucularında işlenebilir. Bu aktarımlar ilgili şirketlerin politikalarına ve uyguladıkları güvencelere tabidir.</p>
+</section>
+<section><h2>10. Saklama süresi</h2>
+<p>Cihazındaki veriler sen silene kadar, iCloud ve Game Center verileri Apple&#x27;ın, reklam verileri Google&#x27;ın politikalarında belirtilen süreler boyunca saklanır.</p>
+</section>
+<section><h2>11. Hakların (KVKK ve GDPR)</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu&#x27;nun 11. maddesi uyarınca kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ya da silinmesini isteme, itiraz etme ve zararın giderilmesini isteme hakların vardır. Avrupa&#x27;daysan GDPR kapsamındaki erişim, düzeltme, silme, kısıtlama, taşınabilirlik ve itiraz hakların geçerlidir.</p>
+<p>Biz sunucumuzda kişisel veri tutmadığımız için oyun verilerin üzerindeki taleplerin çoğu Uygulama içindeki silme seçenekleriyle karşılanır. Google&#x27;ın topladığı veriler için Google&#x27;ın araçlarını kullanabilirsin. Diğer talepler için <a href="mailto:altinelyunusemre@gmail.com">altinelyunusemre@gmail.com</a> adresine yaz; 30 gün içinde yanıt veririz.</p>
+</section>
+<section><h2>12. Güvenlik</h2>
+<p>Verilerin cihazında iOS&#x27;un dosya korumasıyla, iCloud&#x27;da Apple&#x27;ın güvenlik önlemleriyle saklanır. Hiçbir sistem tamamen güvenli değildir, ancak gereksiz veri toplamamak en güçlü korumadır.</p>
+</section>
+<section><h2>13. Değişiklikler</h2>
+<p>Bu politikayı güncellersek yeni sürümü bu sayfada yayınlar ve yürürlük tarihini değiştiririz. Önemli değişiklikleri Uygulama içinde de duyururuz.</p>
+</section>
+<section><h2>14. İletişim</h2>
+<p>Geliştirici: Yunus Emre Altınel — E-posta: <a href="mailto:altinelyunusemre@gmail.com">altinelyunusemre@gmail.com</a></p>
+</section>
+</article>
+<article id="en" lang="en">
+<p class="switch"><a href="#tr">Türkçe sürüm ↑</a></p>
+<h1>Dedektif Privacy Policy</h1>
+<p class="date">Effective date: December 2, 2026</p>
+<p class="intro">This policy explains what data the Dedektif iOS app (the “App”), developed by Yunus Emre Altınel (“developer”, “we”), processes and how. Questions: <a href="mailto:altinelyunusemre@gmail.com">altinelyunusemre@gmail.com</a></p>
+<section class="summary"><h2>In short</h2>
+<ul><li>We do not ask you to create an account. We do not collect your name, email address, phone number or similar details.</li><li>We run no servers of our own. Your game progress and notes are never sent to us.</li><li>The App shows Google AdMob ads. Google collects some device data to serve ads (section 6).</li></ul>
+</section>
+<section><h2>1. Data stored on your device</h2>
+<p>Your game progress (opened clues, moves, accusations), the marks and notes you add to suspects, your archive of finished cases and your settings (music, notifications) are stored only on your device.</p>
+<p>We cannot access this data. Deleting the App deletes the copies on your device.</p>
+</section>
+<section><h2>2. iCloud backup</h2>
+<p>If iCloud is on, your progress and archive sync to your own iCloud account through Apple&#x27;s iCloud key-value storage, so you can continue after reinstalling or on a new device.</p>
+<p>This data is stored by Apple in your account; the developer cannot access it. Apple&#x27;s policy: <a href="https://www.apple.com/legal/privacy/">www.apple.com/legal/privacy/</a></p>
+</section>
+<section><h2>3. Game Center and team cases</h2>
+<p>If you play a team case, your Game Center display name and player identifier are used.</p>
+<p>Match data (the chosen case, opened clues and who opened them, notes you post to the team board, accusation votes) is stored on Apple&#x27;s servers and shared with your teammates. Please do not post personal information on the board.</p>
+</section>
+<section><h2>4. Notifications</h2>
+<p>“Your next move is ready” notifications are scheduled locally on your device; no data is sent anywhere. Game Center notifies you when it is your turn in a team case.</p>
+</section>
+<section><h2>5. Audio</h2>
+<p>Background music plays from a file inside the App. The microphone is not used.</p>
+</section>
+<section><h2>6. Advertising (Google AdMob)</h2>
+<p>The App uses the Google Mobile Ads SDK by Google LLC. Interstitial ads appear at intervals; rewarded ads appear only when you choose them (“Watch an ad, +1 move”).</p>
+<p>Through this SDK Google may collect: your IP address and the approximate location derived from it; your device&#x27;s advertising identifier (IDFA, only if you allow tracking on iOS) or app-scoped identifiers; device and app information; performance and crash data; the ads you see and your interactions with them.</p>
+<p>This data is used to serve and measure ads, to personalize ads if you consent, to prevent fraud and for analytics. Google acts as an independent controller for this data.</p>
+<p>Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> — How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+</section>
+<section><h2>7. Your choices</h2>
+<p>iOS tracking permission: if the App asks to track, you can choose “Ask App Not to Track”; your advertising identifier is then not shared and you see non-personalized ads. You can change this anytime in iPhone Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
+<p>In the EEA, the UK and Switzerland, Google&#x27;s consent form is shown. You can change your choice in App &gt; Settings &gt; Privacy.</p>
+<p>App &gt; Settings &gt; Privacy &gt; “Delete all my data” deletes all game data on your device and in iCloud. You can also delete a single case with “Reset case” in the case menu.</p>
+</section>
+<section><h2>8. Children</h2>
+<p>The App is not directed at children under 13. We do not knowingly collect personal data from children.</p>
+</section>
+<section><h2>9. International transfers</h2>
+<p>When iCloud, Game Center and AdMob are used, data may be processed on Apple&#x27;s and Google&#x27;s servers outside Türkiye. These transfers are governed by those companies&#x27; policies and safeguards.</p>
+</section>
+<section><h2>10. Retention</h2>
+<p>Data on your device is kept until you delete it; iCloud and Game Center data for the periods in Apple&#x27;s policies; advertising data for the periods in Google&#x27;s policies.</p>
+</section>
+<section><h2>11. Your rights (KVKK and GDPR)</h2>
+<p>Under Article 11 of Türkiye&#x27;s Personal Data Protection Law No. 6698 (KVKK) you have the right to learn whether your data is processed, to request information, correction or deletion, to object and to claim compensation. In Europe, your GDPR rights of access, rectification, erasure, restriction, portability and objection apply.</p>
+<p>Because we keep no personal data on any server of ours, most requests about your game data are met by the deletion options in the App. For data collected by Google, use Google&#x27;s tools. For any other request, email <a href="mailto:altinelyunusemre@gmail.com">altinelyunusemre@gmail.com</a>; we reply within 30 days.</p>
+</section>
+<section><h2>12. Security</h2>
+<p>Your data is protected on your device by iOS file protection and in iCloud by Apple&#x27;s safeguards. No system is perfectly secure, but not collecting unnecessary data is the strongest protection.</p>
+</section>
+<section><h2>13. Changes</h2>
+<p>If we update this policy we will publish the new version on this page and change the effective date. Significant changes will also be announced in the App.</p>
+</section>
+<section><h2>14. Contact</h2>
+<p>Developer: Yunus Emre Altınel — Email: <a href="mailto:altinelyunusemre@gmail.com">altinelyunusemre@gmail.com</a></p>
+</section>
+</article>
+</main>
+<footer>Dedektif · <a href="mailto:altinelyunusemre@gmail.com">altinelyunusemre@gmail.com</a></footer>
+</body>
+</html>
